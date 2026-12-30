@@ -3,7 +3,7 @@
 - 💞️ I’m looking to collaborate on projects
 - 📫 How to reach me on here 
 - 😄 Pronouns: She/her
-- ⚡ Fun fact: I am still figuring out how to navigate github. 
+- ⚡ Fun fact: I love baking 🍪 
 
 <!---
 Jessnon-bot4/Jessnon-bot4 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
