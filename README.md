@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @Jessnon-bot4
-- 👀 I’m interested in cybersecurity 
-- 🌱 I’m currently learning how to code
+- 👀 I’m interested in Cybersecurity/Data Analytics 
 - 💞️ I’m looking to collaborate on projects
 - 📫 How to reach me on here 
 - 😄 Pronouns: She/her
